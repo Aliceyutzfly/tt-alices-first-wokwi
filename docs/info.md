@@ -1,20 +1,35 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
+# Seven-Segment Display Logic Circuit
 
 ## How it works
 
-Explain how your project works
+This project implements a combinational digital logic
+circuit that controls a seven-segment display using
+eight dedicated digital inputs.
+
+The circuit uses cascaded two-input OR gates to
+generate the control signals for the seven display
+segments. A separate network of AND gates controls
+the decimal point, which is activated when all
+eight inputs are high.
+
+The circuit operates asynchronously and does not
+require a clock or reset signal.
 
 ## How to test
 
-Explain how to use your project
+Connect the eight dedicated inputs to digital
+switches and the eight dedicated outputs to a
+common-cathode seven-segment display with suitable
+current-limiting resistors.
 
-## External hardware
+Toggle the input switches individually and observe
+the corresponding display segments.
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Set all inputs low to verify that all display
+segments are turned off.
+
+Set all inputs high to verify that all display
+segments and the decimal point are illuminated.
+
+Test different combinations of inputs to verify
+the combinational logic behaviour.
